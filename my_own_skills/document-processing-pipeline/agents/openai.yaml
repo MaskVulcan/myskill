@@ -1,0 +1,7 @@
+interface:
+  display_name: "Document Processing Pipeline"
+  short_description: "Structured document ingest, transform, and rebuild"
+  default_prompt: "Use the `docpipe` CLI to ingest a document into rich_ir.json and clean_text.md, transform it block-by-block, then rebuild it into PDF, DOCX, HTML, or Markdown."
+
+policy:
+  allow_implicit_invocation: true
